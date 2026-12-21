@@ -8,7 +8,7 @@
 
 [Support Pupitre Plume on Patreon](https://www.patreon.com/c/jerome_jouvie)
 
-**Version 0.5.0** — [Download](https://github.com/jerome-jouvie/pupitre-plume-releases/releases/tag/v0.5.0)
+**Version 0.6.0** — [Download](https://github.com/jerome-jouvie/pupitre-plume-releases/releases/tag/v0.6.0)
 
 ### About
 
@@ -56,9 +56,27 @@ The application is not notarised by Apple (that needs a paid developer account),
 
 ### Changelog
 
+#### 0.6.0 - 2026-12-21
+
+**Features**
+
+- Drop a Guitar Pro file on the window to open it.
+
+**Improvements**
+
+- Updates: when a new release is available for your installation, Pupitre Plume now downloads it automatically in the background (and applies self-replacing updates right away, offering a one-click "Restart" button), and standalone Linux binaries run from your home folder are recognized for automatic updates without needing `portable.txt`.
+
+**Fixes**
+
+- Deleting a draft no longer opens an empty tablature when it was the last one.
+- Tablature rendering: a note played by two voices at once (a head shared by an up stem and a down stem) now shows in the active voice's ink, on the tablature and on the staff, instead of looking dimmed.
+
 #### 0.5.0 - 2026-12-13
 
 **Features**
+
+- **Tablature + Notation** display mode (**♪ Notation** button): shows a 5-line standard musical staff above the tablature (clef, key signature, accidentals, dead-note `×` heads, parenthesized tied notes at held bend pitch, bend chevrons and virtual bend notes, ties, H/P slurs, slides, stems, beams, and tuplets); clicking the standard staff selects the matching tablature string and frames the note on both staves.
+- Playback starts from the selected bar, and `Shift+click` selects a bar range (riff) to play or loop.
 
 - Tablature composer and editor: create blank Guitar Pro (`.gp`) tablatures or open existing scores (`.gp`, `.gpx`, `.gp5`, `.gp4`, `.gp3`, `.mxl`) with an editable vector tablature view, double-marker cursor, direct fret entry, context menu, and non-blocking bar rhythm completeness indicator.
 - Left tool panel: manage tracks, tuning presets, capo, searchable GM instrument list, voices (`V1`–`V4`), bar structure (meter, tempo, repeats, volta, double bar), rhythm (whole to 128th, dotted, tuplets, rests, ties), techniques (dead/ghost/let ring/palm mute, hammer-on/pull-off, slides, bend curve editor, vibrato, trill, harmonics, left-hand fingering, dynamic dropdown, strum direction, grace note fret, beat text), and inline score metadata.
@@ -75,7 +93,7 @@ The application is not notarised by Apple (that needs a paid developer account),
 
 [Soutenir Pupitre Plume sur Patreon](https://www.patreon.com/c/jerome_jouvie)
 
-**Version 0.5.0** — [Télécharger](https://github.com/jerome-jouvie/pupitre-plume-releases/releases/tag/v0.5.0)
+**Version 0.6.0** — [Télécharger](https://github.com/jerome-jouvie/pupitre-plume-releases/releases/tag/v0.6.0)
 
 ### Présentation
 
@@ -123,9 +141,27 @@ L’application n’est pas notarisée par Apple (cela demande un compte dévelo
 
 ### Journal des changements
 
+#### 0.6.0 - 2026-12-21
+
+**Fonctionnalités**
+
+- Déposez un fichier Guitar Pro sur la fenêtre pour l'ouvrir.
+
+**Améliorations**
+
+- Mises à jour : lorsqu'une nouvelle version est disponible pour votre installation, Pupitre Plume la télécharge désormais automatiquement en arrière-plan (et applique directement les mises à jour sur les binaires autonomes en proposant un bouton « Redémarrer » en un clic), et les binaires Linux autonomes lancés depuis votre dossier personnel sont reconnus pour la mise à jour automatique sans nécessiter `portable.txt`.
+
+**Correctifs**
+
+- Supprimer un brouillon n'ouvre plus une tablature vide quand c'était le dernier.
+- Rendu des tablatures : une note jouée par deux voix à la fois (une tête partagée par une hampe montante et une hampe descendante) s'affiche désormais avec l'encre de la voix active, sur la tablature comme sur la portée, au lieu de paraître grisée.
+
 #### 0.5.0 - 2026-12-13
 
 **Fonctionnalités**
+
+- Affichage **Tablature + Partition** (bouton **♪ Partition**) : affiche la portée musicale standard à 5 lignes au-dessus de la tablature (clé, armure, altérations, notes mortes `×`, notes liées entre parenthèses à hauteur bendée, chevrons et notes virtuelles de bend, liaisons, H/P, slides, hampes, ligatures et triolets) ; cliquer sur la portée standard sélectionne la corde associée et encadre la note sur les deux portées.
+- Lecture depuis la mesure sélectionnée et sélection d'un intervalle de mesures (riff) par `Maj+clic` pour le lire ou le boucler.
 
 - Compositeur et éditeur de tablatures : créez des tablatures Guitar Pro (`.gp`) vierges ou ouvrez des partitions existantes (`.gp`, `.gpx`, `.gp5`, `.gp4`, `.gp3`, `.mxl`) avec affichage vectoriel éditable, curseur à double repère, saisie directe des frettes, menu contextuel et indicateur non bloquant de remplissage rythmique.
 - Panneau d'outils à gauche : gestion des pistes, accordages prédéfinis, capodastre, liste filtrable d'instruments MIDI, voix (`V1`–`V4`), mesure et structure (signature, tempo, reprises, volta, double barre), rythme (ronde à 128e, pointée, n-olets, silences, liaisons), techniques (note morte/fantôme/let ring/palm mute, hammer-on/pull-off, slides, éditeur de courbe de bend, vibrato, trille, harmoniques, doigté main gauche, sélecteur de nuance, sens de grattage, frette d'appoggiature, texte du temps) et métadonnées en ligne.
